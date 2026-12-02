@@ -14,7 +14,7 @@ services:
     branch: main
     envVars:
       - key: NODE_VERSION
-        value: 26.13.0
+        value: 26.14.0
       - key: NODE_ENV
         value: production
       - key: SLACK_BOT_TOKEN
